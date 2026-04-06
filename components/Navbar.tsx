@@ -25,7 +25,7 @@ export default function Navbar() {
     { name: "Vinhos", href: "/vinhos" },
     { name: "Visitas", href: "/visitas" },
     { name: "Novidades", href: "#" },
-    { name: "Fotos", href: "#" },
+    { name: "Fotos", href: "/fotos" },
   ];
 
   return (
