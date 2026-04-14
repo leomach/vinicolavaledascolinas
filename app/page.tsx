@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import NewsSection from "@/components/news/NewsSection";
+
 export default function Home() {
   return (
     <main className="flex flex-col items-center justify-start w-full">
@@ -144,6 +146,9 @@ export default function Home() {
           </div>
         </article>
       </section>
+
+      {/* Novidades */}
+      <NewsSection />
 
       {/* Nossos Rótulos */}
       <section className="bg-[#3D0000] flex flex-col md:flex-row justify-start items-center text-[#DBB579] h-auto md:h-[800px] gap-[30px] md:gap-10 w-full">

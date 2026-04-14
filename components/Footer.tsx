@@ -7,8 +7,8 @@ export default function Footer() {
     { name: "História", href: "/historia" },
     { name: "Vinhos", href: "/vinhos" },
     { name: "Visitas", href: "/visitas" },
-    { name: "Novidades", href: "#" },
-    { name: "Fotos", href: "#" },
+    { name: "Novidades", href: "/novidades" },
+    { name: "Fotos", href: "/fotos" },
   ];
 
   return (
@@ -33,9 +33,14 @@ export default function Footer() {
             </Link>
           ))}
         </nav>
-        <p className="text-center md:text-left text-[0.9em] mt-2.5">
-          © 2025 Vale das Colinas. Todos os direitos reservados.
-        </p>
+        <div className="flex flex-col md:flex-row justify-between w-full items-center md:items-end">
+          <p className="text-center md:text-left text-[0.9em] mt-2.5">
+            © 2025 Vale das Colinas. Todos os direitos reservados.
+          </p>
+          <Link href="/admin/login" className="text-[0.6em] text-gray-200 hover:text-gray-100 mt-2 md:mt-0 opacity-40 hover:opacity-100 transition-opacity">
+            Acesso Restrito
+          </Link>
+        </div>
       </div>
     </footer>
   );

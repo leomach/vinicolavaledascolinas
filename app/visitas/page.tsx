@@ -32,7 +32,7 @@ export default function Visitas() {
       </section>
 
       {/* Parte 1 */}
-      <section className="bg-[rgba(219,182,121,0.35)] flex flex-col md:flex-row justify-evenly items-center h-auto md:h-[800px] w-full p-[50px_20px] text-[#3D0000]">
+      <section className="bg-[rgba(219,182,121,0.35)] flex flex-col md:flex-column justify-evenly items-center h-auto md:h-[800px] w-full p-[50px_20px] text-[#3D0000]">
         <div className="relative w-4/5 md:w-1/2 h-[300px] md:h-[500px] mb-5 md:mb-0">
           <Image
             src="/img/logo.png"
